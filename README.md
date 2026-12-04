@@ -3,7 +3,7 @@
 Compiler correctness and performance · LLVM · MLIR · AI compilers
 
 <p align="center">
-  <img src="assets/pixel-cat.svg" alt="A pixel cat waving hello: what's up" width="440">
+  <img src="assets/peek-cat.svg" alt="A little pixel cat peeks out and waves: what's up" width="360">
 </p>
 
 ## Contributions
