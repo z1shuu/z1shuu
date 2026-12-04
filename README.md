@@ -3,7 +3,7 @@
 Compiler correctness and performance · LLVM · MLIR · AI compilers
 
 <p align="center">
-  <img src="assets/compiler-flow.svg" alt="An animated compiler pipeline: IR, optimization, and machine code" width="640">
+  <img src="assets/waving-cat.svg" alt="A cute cat waving hello: what's up" width="640">
 </p>
 
 ## Contributions
