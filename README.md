@@ -1,9 +1,9 @@
-# z1shuu
+<h1 align="center">Hey 👋 What's up?</h1>
 
 Compiler correctness and performance · LLVM · MLIR · AI compilers
 
 <p align="center">
-  <img src="assets/peek-cat.svg" alt="A little pixel cat peeks out and waves: what's up" width="360">
+  <img src="assets/peek-cat.svg" alt="A little pixel cat peeks out and waves" width="192">
 </p>
 
 ## Contributions
