@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="assets/cat-greeting.svg" alt="Hey 👋 What's up? A little pixel cat peeks out and waves." width="500">
-</p>
+Compiler correctness and performance · LLVM · MLIR · AI compilers
 
-<p align="center">Compiler correctness and performance · LLVM · MLIR · AI compilers</p>
+<p align="center">
+  <img src="assets/cat-greeting.svg" alt="Hey 👋 What's up? A little pixel cat peeks out and waves." width="420">
+</p>
 
 ## Contributions
 
